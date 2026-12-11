@@ -17,12 +17,6 @@
 
 ---
 
-### Öne çıkan işler
-
-| Proje | Ne yaptım |
-| --- | --- |
-| [**Dr. Levent Uysal**](https://leventuysal.vercel.app) | Next.js + Prisma ile iki dilli kişisel platform ve yönetim paneli: videolu açılış, 3B kitap vitrini, kaydırmalı proje kartları |
-
 ### Bağlantılar
 
 <p>
